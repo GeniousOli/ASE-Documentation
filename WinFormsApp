@@ -1,0 +1,179 @@
+1\Form1.cs
+using BOOSE;
+using Booseapp;
+using Booseapp.Booseapp;
+using System.Diagnostics;
+using System;
+
+namespace WinFormsApp1
+{
+    public partial class Form1 : Form
+    {
+        AppCanvas canvas;
+        MyCommandFactory Factory;
+        StoredProgram Program;
+        IParser Parser;
+
+        public Form1()
+        {
+            InitializeComponent();
+
+            Debug.WriteLine(AboutBOOSE.about());
+
+            // Create canvas
+            canvas = new AppCanvas(800, 450);
+
+            // Show initial canvas
+            pictureBoxCanvas.Image = (Bitmap)canvas.getBitmap();
+
+            // Use your custom BOOSE factory
+            Factory = new MyCommandFactory();
+
+            // Stored program (depending on constructor)
+            Program = new StoredProgram(canvas);
+
+            // Create parser
+            Parser = new Parser(Factory, Program);
+        }
+
+        private void singleline_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;  // Prevent ding sound & new line
+
+                string command = singleline.Text.Trim();
+
+                if (command.Length == 0)
+                    return;
+
+                try
+                {
+                    // Support top-level commands that bypass the parser
+                    if (string.Equals(command, "reset", StringComparison.OrdinalIgnoreCase))
+                    {
+                        ResetCanvas();
+                        pictureBoxCanvas.Image = (Bitmap)canvas.getBitmap();
+                        singleline.Clear();
+                        return;
+                    }
+
+                    if (string.Equals(command, "clear", StringComparison.OrdinalIgnoreCase))
+                    {
+                        ClearProgramText();
+                        singleline.Clear();
+                        return;
+                    }
+
+                    Parser.ParseCommand(command);   // parse a single command
+                    Program.Run();       // execute just that command
+
+                    pictureBoxCanvas.Image = (Bitmap)canvas.getBitmap();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Error: " + ex.Message);
+                }
+
+                singleline.Clear();   // ready for next command
+            }
+        }
+
+        // Returns the program text split into lines
+        public string[] GetProgramLines()
+        {
+            return rtbProgram.Lines ?? System.Array.Empty<string>();
+        }
+
+        // Writes the program lines to the Debug output (with line numbers)
+        public void LogProgramToDebug()
+        {
+            var lines = GetProgramLines();
+            Debug.WriteLine("---- rtbProgram contents ----");
+            for (int i = 0; i < lines.Length; i++)
+            {
+                Debug.WriteLine($"{i + 1}: {lines[i]}");
+            }
+            Debug.WriteLine("---- end ----");
+        }
+
+        // Runs the multiline program from rtbProgram
+        private void button1_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                // Log program content before parsing (useful for debugging)
+                LogProgramToDebug();
+
+                var lines = GetProgramLines();
+                if (lines == null || lines.Length == 0)
+                    return;
+
+                // Create a fresh stored program so repeated runs start clean
+                Program = new StoredProgram(canvas);
+                Parser = new Parser(Factory, Program);
+
+                foreach (var raw in lines)
+                {
+                    var line = raw?.Trim();
+                    if (string.IsNullOrEmpty(line))
+                        continue;
+
+                    // Handle top-level control commands in program text
+                    if (string.Equals(line, "reset", StringComparison.OrdinalIgnoreCase))
+                    {
+                        // Reset canvas and also reset stored program to ensure clean state
+                        ResetCanvas();
+                        // start a fresh stored program tied to the new canvas
+                        Program = new StoredProgram(canvas);
+                        Parser = new Parser(Factory, Program);
+                        continue;
+                    }
+
+                    if (string.Equals(line, "clear", StringComparison.OrdinalIgnoreCase))
+                    {
+                        // Clear the richtextbox and stop parsing remaining lines
+                        ClearProgramText();
+                        break;
+                    }
+
+                    // Parse each non-empty line into the stored program
+                    Parser.ParseCommand(line);
+                }
+
+                // Execute the whole stored program
+                Program.Run();
+
+                // Update display
+                pictureBoxCanvas.Image = (Bitmap)canvas.getBitmap();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+        }
+
+        // Resets the canvas and rebinds Program/Parser to a fresh stored program
+        private void ResetCanvas()
+        {
+            // Use current bitmap size so reset preserves canvas dimensions
+            var bmp = canvas.getBitmap();
+            int w = bmp.Width;
+            int h = bmp.Height;
+
+            canvas = new AppCanvas(w, h);
+
+            // Replace program and parser so further commands target the new canvas
+            Program = new StoredProgram(canvas);
+            Parser = new Parser(Factory, Program);
+
+            pictureBoxCanvas.Image = (Bitmap)canvas.getBitmap();
+        }
+
+        // Clears the program text in the rich textbox
+        private void ClearProgramText()
+        {
+            rtbProgram.Clear();
+        }
+    }
+}

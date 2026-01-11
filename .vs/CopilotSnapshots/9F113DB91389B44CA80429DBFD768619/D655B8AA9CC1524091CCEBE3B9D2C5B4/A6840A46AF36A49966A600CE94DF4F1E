@@ -1,0 +1,91 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Booseapp
+{
+    /// <summary>
+    /// Manages while loop execution state across the program.
+    /// Tracks which loops should skip ahead and handles jump logic.
+    /// </summary>
+    internal static class WhileLoopManager
+    {
+        /// <summary>
+        /// Maps while indices to their corresponding endwhile indices.
+        /// </summary>
+        private static readonly Dictionary<int, int> WhileToEndWhileMap = new();
+
+        /// <summary>
+        /// Maps endwhile indices to their corresponding while indices.
+        /// </summary>
+        private static readonly Dictionary<int, int> EndWhileToWhileMap = new();
+
+        /// <summary>
+        /// Stores the while index that should skip to after endwhile.
+        /// -1 means no skip is pending.
+        /// </summary>
+        private static int _skipToAfterEndwhileIndex = -1;
+
+        /// <summary>
+        /// Registers the mapping between a while and endwhile.
+        /// </summary>
+        public static void RegisterLoopPair(int whileIndex, int endwhileIndex)
+        {
+            WhileToEndWhileMap[whileIndex] = endwhileIndex;
+            EndWhileToWhileMap[endwhileIndex] = whileIndex;
+        }
+
+        /// <summary>
+        /// Clears all registered loop pairs.
+        /// </summary>
+        public static void ClearLoopPairs()
+        {
+            WhileToEndWhileMap.Clear();
+            EndWhileToWhileMap.Clear();
+        }
+
+        /// <summary>
+        /// Sets the skip-to-after-endwhile flag for the given while index.
+        /// </summary>
+        public static void SetSkipToAfterEndwhile(int whileIndex)
+        {
+            if (WhileToEndWhileMap.TryGetValue(whileIndex, out int endwhileIndex))
+            {
+                _skipToAfterEndwhileIndex = endwhileIndex;
+            }
+        }
+
+        /// <summary>
+        /// Clears the skip flag.
+        /// </summary>
+        public static void ClearSkip()
+        {
+            _skipToAfterEndwhileIndex = -1;
+        }
+
+        /// <summary>
+        /// Checks if we should skip to after the given endwhile index.
+        /// </summary>
+        public static bool ShouldSkipToAfterEndwhile(int endwhileIndex)
+        {
+            return _skipToAfterEndwhileIndex == endwhileIndex;
+        }
+
+        /// <summary>
+        /// Gets the while index corresponding to an endwhile index.
+        /// </summary>
+        public static int GetWhileIndexForEndwhile(int endwhileIndex)
+        {
+            EndWhileToWhileMap.TryGetValue(endwhileIndex, out int whileIndex);
+            return whileIndex;
+        }
+
+        /// <summary>
+        /// Gets the endwhile index corresponding to a while index.
+        /// </summary>
+        public static int GetEndWhileIndexForWhile(int whileIndex)
+        {
+            WhileToEndWhileMap.TryGetValue(whileIndex, out int endwhileIndex);
+            return endwhileIndex;
+        }
+    }
+}

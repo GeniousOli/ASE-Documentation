@@ -1,0 +1,101 @@
+﻿using BOOSE;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Booseapp
+{
+    /// <summary>
+    /// Implements the BOOSE Endwhile command to mark the end of a loop block.
+    /// Used after a While command to close the loop execution block.
+    /// Syntax: endwhile or end while
+    /// Example: while x > 5 ... endwhile
+    /// </summary>
+    public class AppEndWhile : ICommand
+    {
+        /// <summary>
+        /// The stored program context.
+        /// </summary>
+        private StoredProgram _program;
+
+        /// <summary>
+        /// Initializes a new instance of the AppEndWhile class.
+        /// </summary>
+        public AppEndWhile()
+        {
+        }
+
+        /// <summary>
+        /// Validates the Endwhile command parameters.
+        /// The Endwhile command typically takes no parameters, but may receive "while" when the syntax is "end while".
+        /// </summary>
+        /// <param name="parameters">The parameters array.</param>
+        /// <exception cref="CommandException">Thrown if parameters are invalid.</exception>
+        public void CheckParameters(string[] parameters)
+        {
+            // Endwhile command takes no parameters normally
+            // But it may receive "while" when the syntax is "end while" (two words)
+            if (parameters != null && parameters.Length > 0)
+            {
+                // Allow single "while" parameter (part of "end while" syntax)
+                if (parameters.Length == 1 && parameters[0].Equals("while", StringComparison.OrdinalIgnoreCase))
+                {
+                    return; // This is valid - it's the "end while" syntax
+                }
+                
+                // Any other parameters are invalid
+                throw new CommandException("Endwhile command does not take any parameters (use 'endwhile' or 'end while').");
+            }
+        }
+
+        /// <summary>
+        /// Compiles the Endwhile command. No compilation needed for endwhile statements.
+        /// </summary>
+        public void Compile()
+        {
+            // Nothing to compile for endwhile
+        }
+
+        /// <summary>
+        /// Executes the Endwhile command by popping the loop context.
+        /// </summary>
+        public void Execute()
+        {
+            // Pop the current loop context from the stack
+            ExecutionStateManager.PopContext();
+        }
+
+        /// <summary>
+        /// Sets up the Endwhile command with the program context and parameters.
+        /// </summary>
+        /// <param name="program">The stored program context.</param>
+        /// <param name="Params">The parameter string (should be empty for Endwhile).</param>
+        /// <exception cref="CommandException">Thrown when invalid parameters are provided.</exception>
+        public void Set(StoredProgram program, string Params)
+        {
+            _program = program ?? throw new ArgumentNullException(nameof(program));
+
+            // Clean up the parameter string
+            string cleanParams = Params;
+            if (!string.IsNullOrEmpty(cleanParams))
+            {
+                // Remove BOM character if present
+                if (cleanParams[0] == '\uFEFF')
+                {
+                    cleanParams = cleanParams.Substring(1);
+                }
+                cleanParams = cleanParams.Trim();
+            }
+
+            // Parse the parameters
+            string[] parameters = string.IsNullOrWhiteSpace(cleanParams)
+                ? System.Array.Empty<string>()
+                : cleanParams.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+
+            // Validate parameters
+            CheckParameters(parameters);
+        }
+    }
+}

@@ -1,0 +1,2057 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Booseapp</name>
+    </assembly>
+    <members>
+        <member name="T:Booseapp.AppArray">
+            <summary>
+            Implements the BOOSE Array command to declare arrays of integers or reals.
+            Extends BOOSE.Array to provide compatibility with BOOSE's Peek and Poke commands.
+            Syntax: array [type] [name] [size] [optional dimensions]
+            Example: array int myArray 10,2 (creates 10x2 array)
+                     array real prices 10 (creates 1D array of size 10)
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray.arrayCount">
+            <summary>
+            A static variable to track the number of declared array variables.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._realArrays">
+            <summary>
+            A static dictionary to store real array values with full precision.
+            Stores 2D arrays as dictionary with key "varName[row,col]"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._intArrays">
+            <summary>
+            A static dictionary to store integer array values.
+            Stores 2D arrays as dictionary with key "varName"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._arrayTypes">
+            <summary>
+            A static dictionary to track array types (int or real) for poke/peek commands.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._program">
+            <summary>
+            The stored program context where variables will be registered.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._type">
+            <summary>
+            The array type: "int" or "real"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._arrayName">
+            <summary>
+            The array variable name.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._rows">
+            <summary>
+            The first dimension (rows) of the array.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._columns">
+            <summary>
+            The second dimension (columns) of the array. Default is 1 for 1D arrays.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._rowsParam">
+            <summary>
+            Row size parameter string (may contain expressions).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppArray._columnsParam">
+            <summary>
+            Column size parameter string (may contain expressions).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppArray.#ctor">
+            <summary>
+            Initializes a new instance of the AppArray class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppArray.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Array command receives correct parameters.
+            Expects: type, name, size [, optional dimension]
+            </summary>
+            <param name="parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when parameters are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppArray.EvaluateDimension(System.String)">
+            <summary>
+            Evaluates dimension parameters which may contain expressions or variable references.
+            </summary>
+            <param name="expression">The dimension expression to evaluate.</param>
+            <returns>The integer result of the expression.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated as a positive integer.</exception>
+        </member>
+        <member name="M:Booseapp.AppArray.Compile">
+            <summary>
+            Compiles the Array command by validating array dimensions.
+            </summary>
+            <exception cref="T:BOOSE.CommandException">Thrown when array dimensions are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppArray.Execute">
+            <summary>
+            Executes the Array command by creating and registering the array.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Array command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string containing type, name, size, [optional dimension].</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppArray.GetIntArray(System.Int32,System.Int32)">
+            <summary>
+            Gets an integer value from an integer array.
+            Overrides BOOSE.Array to use our static dictionary storage.
+            </summary>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+            <returns>The integer value at the specified position.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetRealArray(System.Int32,System.Int32)">
+            <summary>
+            Gets a real value from a real array.
+            Overrides BOOSE.Array to use our static dictionary storage.
+            </summary>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+            <returns>The double value at the specified position.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.SetIntArray(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Sets an integer value in an integer array.
+            Overrides BOOSE.Array to use our static dictionary storage.
+            </summary>
+            <param name="value">The value to set.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+        </member>
+        <member name="M:Booseapp.AppArray.SetRealArray(System.Double,System.Int32,System.Int32)">
+            <summary>
+            Sets a real value in a real array.
+            Overrides BOOSE.Array to use our static dictionary storage.
+            </summary>
+            <param name="value">The value to set.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+        </member>
+        <member name="M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)">
+            <summary>
+            Gets an integer value from an integer array (static method version).
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+            <returns>The integer value at the specified position.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)">
+            <summary>
+            Gets a real value from a real array (static method version).
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+            <returns>The double value at the specified position.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Sets an integer value in an integer array (static method version).
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="value">The value to set.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+        </member>
+        <member name="M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)">
+            <summary>
+            Sets a real value in a real array (static method version).
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="value">The value to set.</param>
+            <param name="row">The row index.</param>
+            <param name="col">The column index.</param>
+        </member>
+        <member name="M:Booseapp.AppArray.ArrayExists(System.String,System.Boolean)">
+            <summary>
+            Checks if an array exists.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="isReal">True if checking for a real array, false for integer array.</param>
+            <returns>True if the array exists, false otherwise.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.ResetArrayCount">
+            <summary>
+            Resets the array count. Useful for testing or restarting the program.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppArray.GetArrayType(System.String)">
+            <summary>
+            Determines the type of an array (int or real).
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <returns>The array type ("int" or "real"), or null if the array is not found.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)">
+            <summary>
+            Gets the dimensions of an array.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="rows">The number of rows (output parameter).</param>
+            <param name="cols">The number of columns (output parameter).</param>
+            <returns>True if the array exists and dimensions were retrieved, false otherwise.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)">
+            <summary>
+            Gets a value from an array by index. Automatically handles both int and real arrays.
+            This method is designed to be called by BOOSE's poke/peek commands.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="row">The row index (for 1D arrays, use 0 for col).</param>
+            <param name="col">The column index (for 1D arrays, use 0).</param>
+            <returns>The value as a string, or null if the array doesn't exist.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)">
+            <summary>
+            Sets a value in an array by index. Automatically handles both int and real arrays.
+            This method is designed to be called by BOOSE's poke/peek commands.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <param name="value">The value to set (as a string).</param>
+            <param name="row">The row index (for 1D arrays, use 0 for col).</param>
+            <param name="col">The column index (for 1D arrays, use 0).</param>
+            <returns>True if the value was set successfully, false if the array doesn't exist.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetIntArrayDirect(System.String)">
+            <summary>
+            Gets the integer array by name. This allows BOOSE Peek/Poke commands to access the arrays.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <returns>The 2D integer array, or null if not found.</returns>
+        </member>
+        <member name="M:Booseapp.AppArray.GetRealArrayDirect(System.String)">
+            <summary>
+            Gets the real array by name. This allows BOOSE Peek/Poke commands to access the arrays.
+            </summary>
+            <param name="arrayName">The name of the array.</param>
+            <returns>The 2D real array, or null if not found.</returns>
+        </member>
+        <member name="T:Booseapp.AppBoolean">
+            <summary>
+            Implements support for boolean variables within the BOOSE environment.
+            Allows declaration, assignment, and evaluation of boolean expressions.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppBoolean._boolVars">
+            <summary>
+            Stores all boolean variables by name.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppBoolean.Program">
+            <summary>
+            Reference to the stored program for expression evaluation.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Boolean command with program context and parameters.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.Compile">
+            <summary>
+            Compiles the boolean command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.Execute">
+            <summary>
+            Executes the boolean declaration or assignment.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.EvaluateBooleanExpression(System.String)">
+            <summary>
+            Evaluates a boolean expression.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.GetBoolValue(System.String)">
+            <summary>
+            Retrieves a boolean variable value.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.GetBoolean(System.String)">
+            <summary>
+            Gets a boolean variable value by name.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.Exists(System.String)">
+            <summary>
+            Checks whether a boolean variable exists.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppBoolean.CheckParameters(System.String[])">
+            <summary>
+            Checks the parameters for the boolean command.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppCall">
+            <summary>
+            Implements the BOOSE Call command to invoke a previously defined method.
+            Syntax: call methodName arg1 arg2 arg3 ...
+            Example: call add 5 3
+            
+            When a method is called:
+            1. Parameters are registered as variables with the provided argument values
+            2. The method body is executed
+            3. The return value is stored in a variable named after the method
+            4. Parameter variables are cleaned up after execution
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCall._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCall._methodName">
+            <summary>
+            The name of the method to call.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCall._arguments">
+            <summary>
+            The argument expressions passed to the method.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCall.#ctor">
+            <summary>
+            Initializes a new instance of the AppCall class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCall.CheckParameters(System.String[])">
+            <summary>
+            Validates the Call command parameters.
+            Requires at least the method name.
+            </summary>
+            <param name="parameters">The parameters array (methodName [arg1 arg2 ...]).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when method name is missing.</exception>
+        </member>
+        <member name="M:Booseapp.AppCall.Compile">
+            <summary>
+            Compiles the Call command. Validates that the method exists.
+            </summary>
+            <exception cref="T:BOOSE.CommandException">Thrown when the method is not defined.</exception>
+        </member>
+        <member name="M:Booseapp.AppCall.Execute">
+            <summary>
+            Executes the Call command:
+            1. Evaluates arguments
+            2. Registers parameters as variables
+            3. Executes method body
+            4. Stores return value
+            5. Cleans up parameter variables
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Call command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string containing methodName [arg1 arg2 ...].</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when program is null.</exception>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppCall.GetMethodName">
+            <summary>
+            Gets the method name being called.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCall.GetArguments">
+            <summary>
+            Gets the arguments passed to the method.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppCanvas">
+            <summary>
+            Implements the BOOSE canvas interface using GDI+ graphics for drawing operations.
+            Provides methods for drawing shapes, managing pen and brush properties, and manipulating the drawing surface.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.CanvasBitmap">
+            <summary>
+            The underlying bitmap that stores the canvas drawing surface.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.g">
+            <summary>
+            The graphics object used for all drawing operations on the canvas bitmap.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.xPos">
+            <summary>
+            The current X position of the drawing pen.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.yPos">
+            <summary>
+            The current Y position of the drawing pen.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.pen">
+            <summary>
+            The pen used for drawing outlines and lines.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCanvas.brush">
+            <summary>
+            The brush used for filling shapes.
+            </summary>
+        </member>
+        <member name="P:Booseapp.AppCanvas.Fill">
+            <summary>
+            Gets or sets a value indicating whether shapes should be filled or just outlined.
+            This is a BOOSE global setting for fill mode.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCanvas.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the AppCanvas class with the specified dimensions.
+            </summary>
+            <param name="width">The width of the canvas in pixels.</param>
+            <param name="height">The height of the canvas in pixels.</param>
+        </member>
+        <member name="P:Booseapp.AppCanvas.Xpos">
+            <summary>
+            Gets or sets the current X position of the pen.
+            </summary>
+        </member>
+        <member name="P:Booseapp.AppCanvas.Ypos">
+            <summary>
+            Gets or sets the current Y position of the pen.
+            </summary>
+        </member>
+        <member name="P:Booseapp.AppCanvas.PenColour">
+            <summary>
+            Gets or sets the pen color. Accepts both Color objects and string color names.
+            BOOSE expects this property to handle both types of color specifications.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCanvas.SetDrawingColor(System.Drawing.Color)">
+            <summary>
+            Sets the drawing color for both pen and brush.
+            </summary>
+            <param name="c">The color to set.</param>
+        </member>
+        <member name="P:Booseapp.AppCanvas.PenWidth">
+            <summary>
+            Gets or sets the width of the pen in pixels.
+            BOOSE supports the 'penwidth' command to modify this value.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Circle(System.Int32,System.Boolean)">
+            <summary>
+            Draws or fills a circle at the current pen position with the specified radius.
+            </summary>
+            <param name="radius">The radius of the circle in pixels.</param>
+            <param name="filled">Indicates whether the circle should be filled (true) or just outlined (false).</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Clear">
+            <summary>
+            Clears the canvas by filling it with white color.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCanvas.DrawTo(System.Int32,System.Int32)">
+            <summary>
+            Draws a line from the current pen position to the specified coordinates and updates the pen position.
+            </summary>
+            <param name="x">The X coordinate of the destination point.</param>
+            <param name="y">The Y coordinate of the destination point.</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.MoveTo(System.Int32,System.Int32)">
+            <summary>
+            Moves the pen to the specified coordinates without drawing a line.
+            </summary>
+            <param name="x">The X coordinate to move to.</param>
+            <param name="y">The Y coordinate to move to.</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Draws or fills a rectangle at the current pen position with the specified dimensions.
+            </summary>
+            <param name="width">The width of the rectangle in pixels.</param>
+            <param name="height">The height of the rectangle in pixels.</param>
+            <param name="filled">Indicates whether the rectangle should be filled (true) or just outlined (false).</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Tri(System.Int32,System.Int32)">
+            <summary>
+            Draws or fills a triangle at the current pen position with the specified dimensions.
+            The triangle's base is horizontal with the peak pointing upward.
+            </summary>
+            <param name="width">The width of the triangle base in pixels.</param>
+            <param name="height">The height of the triangle in pixels.</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.WriteText(System.String)">
+            <summary>
+            Writes text on the canvas at the current pen position.
+            </summary>
+            <param name="text">The text to write on the canvas.</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Reset">
+            <summary>
+            Resets the canvas to its initial state.
+            This moves the pen to the starting position (100, 100) and clears the drawing surface.
+            BOOSE specification: reset clears the canvas and repositions the pen.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCanvas.Set(System.Int32,System.Int32)">
+            <summary>
+            Resizes the canvas to the specified dimensions.
+            </summary>
+            <param name="width">The new width of the canvas in pixels.</param>
+            <param name="height">The new height of the canvas in pixels.</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Sets the pen color using RGB values.
+            BOOSE supports the 'colour r g b' command for this operation.
+            </summary>
+            <param name="red">The red component (0-255).</param>
+            <param name="green">The green component (0-255).</param>
+            <param name="blue">The blue component (0-255).</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.SetBgColour(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Sets the background color using RGB values.
+            BOOSE supports the 'bgcolor r g b' command for this operation.
+            </summary>
+            <param name="red">The red component (0-255).</param>
+            <param name="green">The green component (0-255).</param>
+            <param name="blue">The blue component (0-255).</param>
+        </member>
+        <member name="M:Booseapp.AppCanvas.getBitmap">
+            <summary>
+            Gets the canvas bitmap for display or export.
+            </summary>
+            <returns>The canvas bitmap as an object.</returns>
+        </member>
+        <member name="T:Booseapp.AppCircle">
+            <summary>
+            Implements the BOOSE Circle command to draw a circle with a given radius.
+            This command takes one parameter (the radius) and draws a circle outline at the current pen position.
+            Example user input: "circle 50" or "CIRCLE 100"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCircle._canvas">
+            <summary>
+            The canvas instance on which the circle will be drawn.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCircle._program">
+            <summary>
+            The stored program context used to evaluate variable expressions.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCircle._radius">
+            <summary>
+            The radius of the circle, validated and stored during parameter checking.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppCircle._radiusParam">
+            <summary>
+            The radius parameter string (may contain variable names).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCircle.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the AppCircle class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas on which to draw the circle. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.AppCircle.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Circle command receives exactly one parameter (the radius).
+            The radius can be a literal number or a variable name.
+            </summary>
+            <param name="parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when the radius parameter is missing.</exception>
+        </member>
+        <member name="M:Booseapp.AppCircle.ValidateRadius">
+            <summary>
+            Validates and evaluates the radius parameter.
+            Handles both literal numbers and variable references.
+            </summary>
+            <exception cref="T:BOOSE.CommandException">Thrown when the radius is invalid or not positive.</exception>
+        </member>
+        <member name="M:Booseapp.AppCircle.Compile">
+            <summary>
+            Compiles the Circle command. No compilation is needed for simple drawing commands.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCircle.Execute">
+            <summary>
+            Executes the Circle command by drawing a circle outline at the current pen position.
+            Re-evaluates the radius at execution time to support variable changes.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Circle command with parameters and performs validation.
+            </summary>
+            <param name="Program">The stored program context for evaluating variable expressions.</param>
+            <param name="Params">The parameter string to parse and validate (should contain the radius).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppElse">
+            <summary>
+            Implements the BOOSE Else command for conditional execution.
+            Used after an If command to execute alternative code when the condition is false.
+            Syntax: if condition ... else ... endif
+            Example: if x > 5 forward 100 else back 50 endif
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppElse._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppElse.#ctor">
+            <summary>
+            Initializes a new instance of the AppElse class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppElse.CheckParameters(System.String[])">
+            <summary>
+            Validates the Else command parameters.
+            The Else command typically takes no parameters.
+            </summary>
+            <param name="parameters">The parameters array.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown if parameters are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppElse.Compile">
+            <summary>
+            Compiles the Else command. No compilation needed for else statements.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppElse.Execute">
+            <summary>
+            Executes the Else command by updating the execution state.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Else command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string (should be empty for Else).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppEndFor">
+            <summary>
+            Implements the BOOSE Endfor command to mark the end of a for loop block.
+            Used after a For command to close the loop execution block.
+            Syntax: endfor or end for
+            Example: for i = 1 to 10 step 1 ... endfor
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndFor._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndFor.#ctor">
+            <summary>
+            Initializes a new instance of the AppEndFor class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndFor.CheckParameters(System.String[])">
+            <summary>
+            Validates the Endfor command parameters.
+            The Endfor command typically takes no parameters.
+            </summary>
+            <param name="parameters">The parameters array.</param>
+        </member>
+        <member name="M:Booseapp.AppEndFor.Compile">
+            <summary>
+            Compiles the Endfor command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndFor.Execute">
+            <summary>
+            Executes the Endfor command.
+            The actual loop control is handled by the program execution loop.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Endfor command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string.</param>
+        </member>
+        <member name="T:Booseapp.AppEndIF">
+            <summary>
+            Implements the BOOSE Endif command to mark the end of a conditional block.
+            Used after an If or If/Else command to close the conditional execution block.
+            Also handles "end while" and "end method" syntax by delegating when appropriate.
+            Syntax: endif or end if or end while or end method
+            Example: if x > 5 ... endif
+            Example: while x > 5 ... end while
+            Example: method int add int a, int b ... end method
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndIF._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndIF._delegatedCommand">
+            <summary>
+            The actual command to execute (either this or a delegated command).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndIF.#ctor">
+            <summary>
+            Initializes a new instance of the AppEndIF class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndIF.CheckParameters(System.String[])">
+            <summary>
+            Validates the Endif command parameters.
+            The Endif command typically takes no parameters, but may receive "if", "while", or "method" 
+            when the syntax is "end if", "end while", or "end method" (two words).
+            </summary>
+            <param name="parameters">The parameters array.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown if parameters are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppEndIF.Compile">
+            <summary>
+            Compiles the Endif command. No compilation needed for endif statements.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndIF.Execute">
+            <summary>
+            Executes the Endif command by popping the conditional context.
+            If this was actually an "end while" or "end method" command, delegates appropriately.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Endif command with the program context and parameters.
+            If the parameter is "while" (indicating "end while" syntax), delegates to AppEndWhile.
+            If the parameter is "method" (indicating "end method" syntax), does nothing (AppEndMethod handles it).
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string (should be empty for Endif, or "if"/"while"/"method" for "end if"/"end while"/"end method").</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when program is null.</exception>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppEndMethod">
+            <summary>
+            Implements the BOOSE End Method command to mark the end of a method block.
+            Syntax: end method
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndMethod._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndMethod.#ctor">
+            <summary>
+            Initializes a new instance of the AppEndMethod class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndMethod.CheckParameters(System.String[])">
+            <summary>
+            Validates the End Method command parameters.
+            </summary>
+            <param name="parameters">The parameters array.</param>
+        </member>
+        <member name="M:Booseapp.AppEndMethod.Compile">
+            <summary>
+            Compiles the End Method command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndMethod.Execute">
+            <summary>
+            Executes the End Method command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the End Method command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string.</param>
+        </member>
+        <member name="T:Booseapp.AppEndWhile">
+            <summary>
+            Implements the BOOSE Endwhile command to mark the end of a loop block.
+            Used after a While command to close the loop execution block.
+            Syntax: endwhile or end while
+            Example: while x > 5 ... endwhile
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndWhile._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndWhile._endWhileIndex">
+            <summary>
+            The index of this endwhile statement in the program.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppEndWhile._whileIndex">
+            <summary>
+            The index of the matching while statement.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.#ctor">
+            <summary>
+            Initializes a new instance of the AppEndWhile class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.CheckParameters(System.String[])">
+            <summary>
+            Validates the Endwhile command parameters.
+            The Endwhile command typically takes no parameters, but may receive "while" when the syntax is "end while".
+            </summary>
+            <param name="parameters">The parameters array.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown if parameters are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.Compile">
+            <summary>
+            Compiles the Endwhile command to find matching while.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.Execute">
+            <summary>
+            Executes the Endwhile command by jumping back to the while statement
+            to re-evaluate the condition, or continuing past if the condition is false.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.SetEndWhileIndex(System.Int32)">
+            <summary>
+            Sets the endwhile index.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.SetWhileIndex(System.Int32)">
+            <summary>
+            Sets the while index.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.GetWhileIndex">
+            <summary>
+            Gets the while index.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.GetEndWhileIndex">
+            <summary>
+            Gets the endwhile index.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Endwhile command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string (should be empty for Endwhile).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppFor">
+            <summary>
+            Implements the BOOSE For command to mark the beginning of a for loop block.
+            Used to execute a block of commands repeatedly for a range of values.
+            Syntax: for variable = start to end step increment
+            Example: for i = 1 to 10 step 1 ... endfor
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._loopVariable">
+            <summary>
+            The loop variable name (e.g., "i", "count").
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._startExpr">
+            <summary>
+            The starting value expression (e.g., "1", "x").
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._endExpr">
+            <summary>
+            The ending value expression (e.g., "10", "y").
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._stepExpr">
+            <summary>
+            The step/increment value expression (e.g., "1", "x + 1").
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppFor._currentValue">
+            <summary>
+            The current value of the loop variable.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.#ctor">
+            <summary>
+            Initializes a new instance of the AppFor class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.CheckParameters(System.String[])">
+            <summary>
+            Validates that the For command receives proper parameters.
+            Expected format: variable = start to end step increment
+            </summary>
+            <param name="parameters">The parameters array.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when parameters are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppFor.Compile">
+            <summary>
+            Compiles the For command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.Execute">
+            <summary>
+            Executes the For command by initializing the loop variable.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.GetLoopVariable">
+            <summary>
+            Gets the loop variable name.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.GetEndExpr">
+            <summary>
+            Gets the end value expression.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.GetStepExpr">
+            <summary>
+            Gets the step value expression.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppFor.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            </summary>
+            <param name="expression">The expression to evaluate.</param>
+            <returns>The integer result of the expression.</returns>
+        </member>
+        <member name="M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the For command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string containing the loop specification.</param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Booseapp.AppIf" -->
+        <member name="F:Booseapp.AppIf._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "F:Booseapp.AppIf._condition" -->
+        <member name="M:Booseapp.AppIf.#ctor">
+            <summary>
+            Initializes a new instance of the AppIf class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppIf.CheckParameters(System.String[])">
+            <summary>
+            Validates that the If command receives a condition parameter.
+            </summary>
+            <param name="parameters">The parameters array containing the condition.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when no condition is provided.</exception>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Booseapp.AppIf.EvaluateCondition(System.String)" -->
+        <member name="M:Booseapp.AppIf.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            Supports operators: +, -, *, /, % with standard precedence.
+            </summary>
+            <param name="expression">The expression to evaluate.</param>
+            <returns>The double result of the expression.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated.</exception>
+        </member>
+        <member name="M:Booseapp.AppIf.Compile">
+            <summary>
+            Compiles the If command. No compilation needed for if statements.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppIf.Execute">
+            <summary>
+            Executes the If command by evaluating the condition and managing execution state.
+            Uses ExecutionStateManager to track whether subsequent commands should execute.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the If command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string containing the condition.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppInt">
+            <summary>
+            Implements the BOOSE Int command to declare integer variables.
+            Adds custom restrictions to limit the total number of variables to no more than 100.
+            Throws a RestrictionException if the limit is exceeded.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppInt.variablenum">
+            <summary>
+            A static variable to track the number of declared integer variables.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppInt._program">
+            <summary>
+            The stored program context where variables will be registered.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppInt._variableName">
+            <summary>
+            The variable name to be declared or assigned.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppInt._initialValue">
+            <summary>
+            The initial value expression for the variable (can be a literal number or an expression).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppInt._isAssignment">
+            <summary>
+            Indicates whether this is an assignment operation (has = operator in params).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppInt.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Booseapp.AppInt"/> class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppInt.SetVariableName(System.String)">
+            <summary>
+            Sets the variable name explicitly. Used for assignments where the variable name
+            is the command type and not included in the parameters.
+            </summary>
+            <param name="variableName">The name of the variable being assigned.</param>
+        </member>
+        <member name="M:Booseapp.AppInt.CheckParameters(System.String[])">
+            <summary>
+            Validates that an integer variable name is provided and checks restrictions.
+            Also handles optional initialization values (e.g., "radius" or "width = 2*radius").
+            For assignments to existing variables, validation happens in Execute() method.
+            </summary>
+            <param name="parameters">The parameters array containing the variable name and optional value.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when no variable name is provided or format is invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppInt.EvaluateArithmeticExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            Supports operators: +, -, *, /, % with standard precedence.
+            </summary>
+            <param name="expression">The expression to evaluate (e.g., "2*radius", "10 + x", "height - 5").</param>
+            <returns>The integer result of the expression.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated.</exception>
+        </member>
+        <member name="M:Booseapp.AppInt.Restrictions">
+            <summary>
+            Restricts the number of integer variables to be no more than 100.
+            Throws a <see cref="T:BOOSE.RestrictionException"/> if the count would exceed 100.
+            </summary>
+            <exception cref="T:BOOSE.RestrictionException">Thrown when the variable count exceeds 100.</exception>
+        </member>
+        <member name="M:Booseapp.AppInt.Compile">
+            <summary>
+            Compiles the Int command. No compilation is needed for variable declaration.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppInt.Execute">
+            <summary>
+            Executes the Int command by registering the variable in the stored program or updating it if it already exists.
+            If an initial value was provided, it will be evaluated and assigned.
+            This supports both declarations (int radius) and assignments (radius = 50).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Int command with the program context and parameters.
+            Handles both simple declarations (int radius) and initializations (int radius = 50).
+            Also handles assignments (width = 2*radius where width is the command name).
+            </summary>
+            <param name="program">The stored program context where variables will be registered.</param>
+            <param name="Params">The parameter string containing the variable name and optional initialization value.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppInt.ResetVariableCount">
+            <summary>
+            Resets the variable counter. Useful for testing or restarting the program.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppMethod">
+            <summary>
+            Implements the BOOSE Method command to declare a method/function.
+            Syntax: method returnType methodName param1Type param1Name, param2Type param2Name, ...
+            Example: method int add int a, int b
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMethod._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMethod._methodDefinition">
+            <summary>
+            The method definition being created.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMethod.#ctor">
+            <summary>
+            Initializes a new instance of the AppMethod class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMethod.CheckParameters(System.String[])">
+            <summary>
+            Validates the Method command parameters.
+            Format: returnType methodName paramType1 paramName1, paramType2 paramName2, ...
+            </summary>
+            <param name="parameters">The parameters array.</param>
+        </member>
+        <member name="M:Booseapp.AppMethod.Compile">
+            <summary>
+            Compiles the Method command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMethod.Execute">
+            <summary>
+            Executes the Method command - registers the method definition.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMethod.GetMethodDefinition">
+            <summary>
+            Gets the method definition.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMethod.GetMethodName">
+            <summary>
+            Gets the method name from the method definition.
+            </summary>
+            <returns>The name of the method.</returns>
+        </member>
+        <member name="M:Booseapp.AppMethod.SetMethodStartIndex(System.Int32)">
+            <summary>
+            Sets the start line index for this method in the program.
+            </summary>
+            <param name="startIndex">The line index where the method begins.</param>
+        </member>
+        <member name="M:Booseapp.AppMethod.SetMethodEndIndex(System.Int32)">
+            <summary>
+            Sets the end line index for this method in the program.
+            </summary>
+            <param name="endIndex">The line index where the method ends (at 'end method').</param>
+        </member>
+        <member name="M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Method command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string.</param>
+        </member>
+        <member name="T:Booseapp.AppMoveto">
+            <summary>
+            Implements the BOOSE MoveTo command to move the pen to a specified position.
+            This command takes two parameters (X and Y coordinates) and moves the pen to that location without drawing.
+            Example user input: "moveto 100,150" or "MOVETO 200 300"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._canvas">
+            <summary>
+            The canvas instance on which the pen position will be updated.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._program">
+            <summary>
+            The stored program context used to evaluate variable expressions.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._x">
+            <summary>
+            The X coordinate to move the pen to.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._y">
+            <summary>
+            The Y coordinate to move the pen to.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._xParam">
+            <summary>
+            The X coordinate parameter string (may contain variable names).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppMoveto._yParam">
+            <summary>
+            The Y coordinate parameter string (may contain variable names).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMoveto.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the AppMoveto class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas on which the pen position will be updated. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.AppMoveto.CheckParameters(System.String[])">
+            <summary>
+            Validates that the MoveTo command receives exactly two parameters (X and Y coordinates).
+            The coordinates can be literal numbers or variable names.
+            </summary>
+            <param name="parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when the parameters are missing or incorrect format.</exception>
+        </member>
+        <member name="M:Booseapp.AppMoveto.ValidateCoordinates">
+            <summary>
+            Validates and evaluates the coordinate parameters.
+            Handles both literal numbers and variable references.
+            </summary>
+            <exception cref="T:BOOSE.CommandException">Thrown when the coordinates are invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppMoveto.Compile">
+            <summary>
+            Compiles the MoveTo command. No compilation is needed for simple drawing commands.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMoveto.Execute">
+            <summary>
+            Executes the MoveTo command by updating the pen position without drawing.
+            Re-evaluates coordinates at execution time to support variable changes.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the MoveTo command with parameters and performs validation.
+            </summary>
+            <param name="Program">The stored program context for evaluating variable expressions.</param>
+            <param name="Params">The parameter string to parse and validate (should contain X and Y coordinates separated by space or comma).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppPeek">
+            <summary>
+            Custom implementation of the BOOSE Peek command to handle arrays created by AppArray.
+            Syntax: peek varName = arrayName row [col]
+            Example: peek x = nums 5
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPeek._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPeek._varName">
+            <summary>
+            The variable to store the result.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPeek._arrayName">
+            <summary>
+            The name of the array being accessed.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPeek._rowParam">
+            <summary>
+            The row/first index of the array element.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPeek._colParam">
+            <summary>
+            The column/second index of the array element (optional).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppPeek.CheckParameters(System.String[])">
+            <summary>
+            Validates peek command parameters.
+            Expected format: varName = arrayName row [col]
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppPeek.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variable references.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppPoke">
+            <summary>
+            Custom implementation of the BOOSE Poke command to handle arrays created by AppArray.
+            Syntax: poke arrayName row [col] = value
+            Example: poke nums 5 = 99
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPoke._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPoke._arrayName">
+            <summary>
+            The name of the array being written to.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPoke._rowParam">
+            <summary>
+            The row/first index of the array element.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPoke._colParam">
+            <summary>
+            The column/second index of the array element (optional).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppPoke._valueParam">
+            <summary>
+            The value to store in the array.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppPoke.CheckParameters(System.String[])">
+            <summary>
+            Validates poke command parameters.
+            Expected format: arrayName row [col] = value
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppPoke.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variable references.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppPoke.EvaluateDoubleExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variable or real number references.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppReal">
+            <summary>
+            Implements the BOOSE Real command to declare real (floating-point) variables.
+            Adds custom restrictions to limit the total number of variables to no more than 100.
+            Throws a RestrictionException if the limit is exceeded.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal.variablenum">
+            <summary>
+            A static variable to track the number of declared real variables.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal._realVariables">
+            <summary>
+            A static dictionary to store real variable values with full precision.
+            This works around the limitation of Evaluation.Value being an int.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal._program">
+            <summary>
+            The stored program context where variables will be registered.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal._variableName">
+            <summary>
+            The variable name to be declared or assigned.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal._initialValue">
+            <summary>
+            The initial value expression for the variable (can be a literal number or an expression).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppReal._isAssignment">
+            <summary>
+            Indicates whether this is an assignment operation (has = operator in params).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppReal.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Booseapp.AppReal"/> class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppReal.SetVariableName(System.String)">
+            <summary>
+            Sets the variable name explicitly. Used for assignments where the variable name
+            is the command type and not included in the parameters.
+            </summary>
+            <param name="variableName">The name of the variable being assigned.</param>
+        </member>
+        <member name="M:Booseapp.AppReal.CheckParameters(System.String[])">
+            <summary>
+            Validates that a real variable name is provided and checks restrictions.
+            Also handles optional initialization values (e.g., "radius" or "width = 2.5*radius").
+            For assignments to existing variables, validation happens in Execute() method.
+            </summary>
+            <param name="parameters">The parameters array containing the variable name and optional value.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when no variable name is provided or format is invalid.</exception>
+        </member>
+        <member name="M:Booseapp.AppReal.EvaluateArithmeticExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            Supports operators: +, -, *, /, % with standard precedence.
+            </summary>
+            <param name="expression">The expression to evaluate (e.g., "2.5*radius", "10.5 + x", "height - 5.2").</param>
+            <returns>The double result of the expression.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated.</exception>
+        </member>
+        <member name="M:Booseapp.AppReal.Restrictions">
+            <summary>
+            Restricts the number of real variables to be no more than 100.
+            Throws a <see cref="T:BOOSE.RestrictionException"/> if the count would exceed 100.
+            </summary>
+            <exception cref="T:BOOSE.RestrictionException">Thrown when the variable count exceeds 100.</exception>
+        </member>
+        <member name="M:Booseapp.AppReal.Compile">
+            <summary>
+            Compiles the Real command. No compilation is needed for variable declaration.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppReal.Execute">
+            <summary>
+            Executes the Real command by registering the variable in the stored program or updating it if it already exists.
+            If an initial value was provided, it will be evaluated and assigned.
+            This supports both declarations (real radius) and assignments (radius = 50.5).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Real command with the program context and parameters.
+            Handles both simple declarations (real radius) and initializations (real radius = 50.5).
+            Also handles assignments (width = 2.5*radius where width is the command name).
+            </summary>
+            <param name="program">The stored program context where variables will be registered.</param>
+            <param name="Params">The parameter string containing the variable name and optional initialization value.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppReal.ResetVariableCount">
+            <summary>
+            Resets the variable counter. Useful for testing or restarting the program.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppReal.TryGetRealVariable(System.String,System.Double@)">
+            <summary>
+            Gets the value of a real variable if it exists in the dictionary.
+            This allows other classes like AppWrite to access real variable values with full precision.
+            </summary>
+            <param name="variableName">The name of the variable to retrieve.</param>
+            <param name="value">The double value of the variable (output parameter).</param>
+            <returns>True if the variable exists and was retrieved, false otherwise.</returns>
+        </member>
+        <member name="M:Booseapp.AppReal.SetRealVariable(System.String,System.Double)">
+            <summary>
+            Sets the value of a real variable in the dictionary.
+            This allows other commands like AppPeek to update real variable values with full precision.
+            </summary>
+            <param name="variableName">The name of the variable to set.</param>
+            <param name="value">The double value to set.</param>
+        </member>
+        <member name="T:Booseapp.AppRectangle">
+            <summary>
+            Implements the BOOSE Rectangle command to draw a rectangle with specified dimensions.
+            This command takes two parameters (width and height) and draws a rectangle outline at the current pen position.
+            Example user input: "rect 100,150" or "RECT 200 300"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._canvas">
+            <summary>
+            The canvas instance on which the rectangle will be drawn.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._program">
+            <summary>
+            The stored program context used to evaluate variable expressions.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._width">
+            <summary>
+            The width of the rectangle, validated and stored during parameter checking.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._height">
+            <summary>
+            The height of the rectangle, validated and stored during parameter checking.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._widthParam">
+            <summary>
+            The width parameter string (may contain variable names).
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppRectangle._heightParam">
+            <summary>
+            The height parameter string (may contain variable names).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppRectangle.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the AppRectangle class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas on which to draw the rectangle. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.AppRectangle.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Rectangle command receives exactly two parameters (width and height).
+            The dimensions can be literal numbers or variable names.
+            </summary>
+            <param name="parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when the parameters are missing or incorrect format.</exception>
+        </member>
+        <member name="M:Booseapp.AppRectangle.ValidateDimensions">
+            <summary>
+            Validates and evaluates the dimension parameters.
+            Handles both literal numbers and variable references.
+            </summary>
+            <exception cref="T:BOOSE.CommandException">Thrown when the dimensions are invalid or not positive.</exception>
+        </member>
+        <member name="M:Booseapp.AppRectangle.Compile">
+            <summary>
+            Compiles the Rectangle command. No compilation is needed for simple drawing commands.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppRectangle.Execute">
+            <summary>
+            Executes the Rectangle command by drawing a rectangle outline at the current pen position.
+            Re-evaluates dimensions at execution time to support variable changes.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Rectangle command with parameters and performs validation.
+            </summary>
+            <param name="Program">The stored program context for evaluating variable expressions.</param>
+            <param name="Params">The parameter string to parse and validate (should contain width and height separated by space or comma).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.AppStoredProgram">
+            <summary>
+            Extended StoredProgram that integrates with ExecutionStateManager for proper if/else/endif handling.
+            This class wraps the execution of commands to respect conditional execution flow.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppStoredProgram.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the AppStoredProgram class.
+            </summary>
+            <param name="canvas">The canvas instance for drawing operations.</param>
+        </member>
+        <member name="M:Booseapp.AppStoredProgram.Run">
+            <summary>
+            Runs the program, executing commands in sequence while respecting conditional execution state.
+            Commands are skipped if they are within a conditional block that should not execute.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppStoredProgram.ExecuteCommandsWithConditionals(System.Collections.Generic.List{BOOSE.ICommand})">
+            <summary>
+            Executes commands while respecting conditional execution state.
+            </summary>
+            <param name="commands">The commands to execute.</param>
+        </member>
+        <member name="M:Booseapp.AppStoredProgram.IsControlFlowCommand(BOOSE.ICommand)">
+            <summary>
+            Determines if a command is a control flow command (if, else, endif).
+            These commands should always execute to properly manage execution state.
+            </summary>
+            <param name="command">The command to check.</param>
+            <returns>True if the command is a control flow command, false otherwise.</returns>
+        </member>
+        <member name="T:Booseapp.AppWhile">
+            <summary>
+            Implements the BOOSE While command to mark the beginning of a loop block.
+            Used to execute a block of commands repeatedly while a condition is true.
+            Syntax: while condition
+            Example: while x > 5 ... endwhile
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppWhile._program">
+            <summary>
+            The stored program context.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "F:Booseapp.AppWhile._condition" -->
+        <member name="F:Booseapp.AppWhile._whileIndex">
+            <summary>
+            The index of this while statement in the program.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppWhile._endWhileIndex">
+            <summary>
+            The index of the matching endwhile statement.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.#ctor">
+            <summary>
+            Initializes a new instance of the AppWhile class.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.CheckParameters(System.String[])">
+            <summary>
+            Validates that the While command receives a condition parameter.
+            </summary>
+            <param name="parameters">The parameters array containing the condition.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when no condition is provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppWhile.Compile">
+            <summary>
+            Compiles the While command to find matching endwhile.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.Execute">
+            <summary>
+            Executes the While command by evaluating the condition.
+            If true, continues to the next command (loop body).
+            If false, jumps to the command after endwhile.
+            Note: The actual loop control (jumping back/forward) is handled by Form1.ExecuteProgramWithLoops()
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.SetWhileIndex(System.Int32)">
+            <summary>
+            Sets the while index in the program.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.SetEndWhileIndex(System.Int32)">
+            <summary>
+            Sets the endwhile index.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWhile.GetCondition">
+            <summary>
+            Gets the condition for this while loop.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Booseapp.AppWhile.EvaluateCondition(System.String)" -->
+        <member name="M:Booseapp.AppWhile.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            Supports operators: +, -, *, /, % with standard precedence.
+            </summary>
+            <param name="expression">The expression to evaluate.</param>
+            <returns>The double result of the expression.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated.</exception>
+        </member>
+        <member name="M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the While command with the program context and parameters.
+            </summary>
+            <param name="program">The stored program context.</param>
+            <param name="Params">The parameter string containing the condition.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppWhile.GetEndWhileIndex">
+            <summary>
+            Gets the endwhile index for this while loop.
+            </summary>
+        </member>
+        <member name="T:Booseapp.AppWrite">
+            <summary>
+            Implements the BOOSE Write command to output expressions (including arithmetic and variable references) to the canvas.
+            This command evaluates expressions with variables and writes the result as text at the current pen position.
+            Example user input: "write 42" or "write length * width"
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppWrite._canvas">
+            <summary>
+            The canvas instance on which the text will be written.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppWrite._program">
+            <summary>
+            The stored program context used to evaluate variable expressions.
+            </summary>
+        </member>
+        <member name="F:Booseapp.AppWrite._expression">
+            <summary>
+            The expression string to evaluate and write (may contain variables and arithmetic operations).
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWrite.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the AppWrite class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas on which to write the text. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.AppWrite.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Write command receives at least one parameter (the expression).
+            The expression can be a literal number, a variable name, or an arithmetic expression.
+            </summary>
+            <param name="parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when no expression is provided.</exception>
+        </member>
+        <member name="M:Booseapp.AppWrite.EvaluateExpression(System.String)">
+            <summary>
+            Evaluates an expression that may contain variables and arithmetic operators.
+            Also supports string concatenation with the + operator (e.g., "prefix" + variable).
+            Supports operators: +, -, *, /, % with standard precedence.
+            </summary>
+            <param name="expression">The expression to evaluate (e.g., "length * width", "10 + x", '"prefix"+y').</param>
+            <returns>The result of the expression as a string.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when the expression cannot be evaluated.</exception>
+        </member>
+        <member name="M:Booseapp.AppWrite.EvaluateStringExpression(System.String)">
+            <summary>
+            Evaluates string concatenation expressions with the + operator.
+            Supports mixing string literals (in quotes) with variable references.
+            Example: "prefix" + variable + "suffix"
+            </summary>
+            <param name="expression">The expression containing string literals and/or variables.</param>
+            <returns>The concatenated result.</returns>
+        </member>
+        <member name="M:Booseapp.AppWrite.Compile">
+            <summary>
+            Compiles the Write command. No compilation is needed for write commands.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWrite.Execute">
+            <summary>
+            Executes the Write command by evaluating the expression and writing the result to the canvas.
+            Evaluates expressions at execution time to support variable changes.
+            </summary>
+        </member>
+        <member name="M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Write command with the program context and parameters.
+            Handles both literal values and expressions with variables.
+            </summary>
+            <param name="program">The stored program context for evaluating variable expressions.</param>
+            <param name="Params">The parameter string to parse and validate (should contain the expression to write).</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.Clear">
+            <summary>
+            Implements the BOOSE Clear command that clears the drawing canvas.
+            This command takes no parameters and removes all drawings from the canvas.
+            </summary>
+        </member>
+        <member name="F:Booseapp.Clear._canvas">
+            <summary>
+            The canvas instance on which the clear operation will be performed.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Clear.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the Clear class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas to be cleared. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.Clear.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Clear command receives no parameters.
+            </summary>
+            <param name="Parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when parameters are provided to the Clear command.</exception>
+        </member>
+        <member name="M:Booseapp.Clear.Compile">
+            <summary>
+            Compiles the Clear command. No compilation is needed for this command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Clear.Execute">
+            <summary>
+            Executes the Clear command by clearing the canvas.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Clear.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Clear command with parameters and performs validation.
+            </summary>
+            <param name="Program">The stored program context (not used by Clear command).</param>
+            <param name="Params">The parameter string to parse and validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="T:Booseapp.ExecutionStateManager">
+            <summary>
+            Manages the execution state for conditional blocks (if/else/endif).
+            Tracks whether we're inside an if block, what the condition result was, and whether we should skip execution.
+            </summary>
+        </member>
+        <member name="F:Booseapp.ExecutionStateManager._contextStack">
+            <summary>
+            Stack of conditional execution contexts. Each entry represents a nested if/else block.
+            </summary>
+        </member>
+        <member name="T:Booseapp.ExecutionStateManager.ConditionalContext">
+            <summary>
+            Represents a single if/else/endif conditional block context.
+            </summary>
+        </member>
+        <member name="P:Booseapp.ExecutionStateManager.ConditionalContext.ConditionResult">
+            <summary>
+            Whether the if condition evaluated to true.
+            </summary>
+        </member>
+        <member name="P:Booseapp.ExecutionStateManager.ConditionalContext.InElseBlock">
+            <summary>
+            Whether we are currently in the else block.
+            </summary>
+        </member>
+        <member name="P:Booseapp.ExecutionStateManager.ConditionalContext.ShouldSkip">
+            <summary>
+            Whether we should skip execution in the current block.
+            </summary>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.PushContext(System.Boolean)">
+            <summary>
+            Pushes a new conditional context when an if statement is encountered.
+            </summary>
+            <param name="conditionResult">Whether the if condition evaluated to true.</param>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.HandleElse">
+            <summary>
+            Handles the else keyword by updating the current context.
+            Switches execution mode: skip else block if if-block was executed (condition true).
+            </summary>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.PopContext">
+            <summary>
+            Pops the conditional context when endif is encountered.
+            </summary>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.ShouldSkipExecution">
+            <summary>
+            Checks whether commands should be skipped based on current conditional state.
+            </summary>
+            <returns>True if commands should be skipped, false if they should execute.</returns>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.Reset">
+            <summary>
+            Resets the execution state (useful for testing or restarting programs).
+            </summary>
+        </member>
+        <member name="M:Booseapp.ExecutionStateManager.GetDepth">
+            <summary>
+            Gets the current nesting depth of conditional blocks.
+            </summary>
+            <returns>The number of nested if blocks.</returns>
+        </member>
+        <member name="T:Booseapp.MethodDefinition">
+            <summary>
+            Represents a method definition with its signature and body.
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.MethodName">
+            <summary>
+            The name of the method.
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.ReturnType">
+            <summary>
+            The return type of the method (e.g., "int", "real").
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.Parameters">
+            <summary>
+            The parameters of the method (parameter name -> parameter type).
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.StartLine">
+            <summary>
+            The start line of the method body in the program.
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.EndLine">
+            <summary>
+            The end line of the method body in the program.
+            </summary>
+        </member>
+        <member name="P:Booseapp.MethodDefinition.ReturnValue">
+            <summary>
+            The return value of the method.
+            </summary>
+        </member>
+        <member name="T:Booseapp.MyCommandFactory">
+            <summary>
+            Factory class for creating BOOSE command instances.
+            Implements the Factory design pattern by extending to provide
+            creation of custom commands (Clear, Reset, Circle, MoveTo, Rectangle) while delegating other commands to the base factory.
+            Uses the singleton pattern to ensure a single factory instance throughout the application.
+            </summary>
+            <remarks>
+            This factory maintains a reference to an instance that is used to initialize
+            all created commands. Custom commands are checked first before delegating to the base factory
+            for built-in BOOSE commands.
+            </remarks>
+        </member>
+        <member name="F:Booseapp.MyCommandFactory._instance">
+            <summary>
+            Singleton instance of MyCommandFactory.
+            Ensures only one factory instance exists per application lifetime.
+            </summary>
+        </member>
+        <member name="F:Booseapp.MyCommandFactory._canvas">
+            <summary>
+            The canvas instance used by all created commands to perform drawing operations.
+            </summary>
+        </member>
+        <member name="M:Booseapp.MyCommandFactory.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+            <param name="canvas">The canvas instance that will be used to initialize all created commands.</param>
+            <remarks>
+            This constructor is private to enforce the singleton pattern.
+            Use the static method to obtain or create a factory instance.
+            </remarks>
+        </member>
+        <member name="M:Booseapp.MyCommandFactory.Instance(BOOSE.ICanvas)">
+            <summary>
+            Gets the singleton instance of MyCommandFactory.
+            Creates a new instance on the first call; subsequent calls return the existing instance.
+            </summary>
+            <param name="canvas">The canvas instance to associate with the factory.
+            This parameter is only used if the factory has not yet been instantiated.</param>
+            <returns>The singleton instance of MyCommandFactory.</returns>
+            <remarks>
+            Once an instance has been created, providing a different canvas in subsequent calls
+            will have no effect; the factory will continue to use the canvas from its initial creation.
+            </remarks>
+        </member>
+        <member name="M:Booseapp.MyCommandFactory.MakeCommand(System.String)">
+            <summary>
+            Creates and returns a command instance of the specified type.
+            Attempts to create custom commands (Clear, Reset, Circle, MoveTo, Rectangle, Int, Real, Array, Write, Poke, Peek, If, Else, Endif, While, Endwhile, Method, EndMethod, Call) first, then delegates to the base factory
+            for built-in BOOSE commands. Also handles variable assignments by treating them as Int commands.
+            </summary>
+            <param name="commandType">The type of command to create. Case-insensitive.
+            Recognized custom types: "clear", "reset", "circle", "moveto", "rect", "int", "real", "array", "write", "poke", "peek", "if", "else", "endif", "while", "endwhile", "end", "method", "endmethod", "call".</param>
+            <returns>An instance corresponding to the specified command type.</returns>
+            <exception cref="T:BOOSE.CommandException">Thrown when:
+            - The canvas is null for custom commands (Clear, Reset, Circle, MoveTo, Rectangle, Write).
+            - An unknown command type is requested and the base factory returns null.
+            </exception>
+            <remarks>
+            Command resolution order:
+            1. Check for custom "clear" command
+            2. Check for custom "reset" command
+            3. Check for custom "circle" command
+            4. Check for custom "moveto" command
+            5. Check for custom "rect" command
+            6. Check for custom "int" command
+            7. Check for custom "real" command
+            8. Check for custom "array" command
+            9. Check for custom "write" command
+            10. Check for custom "poke" command
+            11. Check for custom "peek" command
+            12. Check for custom "if" command
+            13. Check for custom "else" command
+            14. Check for custom "endif" or "end if" command
+            15. Check for custom "while" command
+            16. Check for custom "endwhile" or "end while" command
+            17. Check for custom "method" command
+            18. Check for custom "endmethod" command
+            19. Check for custom "call" command
+            20. Delegate to base factory for built-in commands
+            21. If no match, return an AppInt instance (handles both declarations and assignments)
+            </remarks>
+        </member>
+        <member name="M:Booseapp.MyCommandFactory.IsLikelyVariableName(System.String)">
+            <summary>
+            Determines if a command name looks like it could be a variable name rather than a BOOSE command.
+            This helps avoid unnecessary calls to the base factory for likely variable references.
+            </summary>
+            <param name="name">The command name to check.</param>
+            <returns>True if the name looks like a variable name; false if it looks like a BOOSE command.</returns>
+        </member>
+        <member name="T:Booseapp.Reset">
+            <summary>
+            Implements the BOOSE Reset command that resets the canvas to its initial state.
+            This command clears all drawings and repositions the pen to the starting position.
+            </summary>
+        </member>
+        <member name="F:Booseapp.Reset._canvas">
+            <summary>
+            The canvas instance on which the reset operation will be performed.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Reset.#ctor(BOOSE.ICanvas)">
+            <summary>
+            Initializes a new instance of the Reset class with a canvas reference.
+            </summary>
+            <param name="canvas">The canvas to be reset. Must not be null.</param>
+            <exception cref="T:System.ArgumentNullException">Thrown when canvas is null.</exception>
+        </member>
+        <member name="M:Booseapp.Reset.CheckParameters(System.String[])">
+            <summary>
+            Validates that the Reset command receives no parameters.
+            </summary>
+            <param name="Parameters">The parameters array to validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when parameters are provided to the Reset command.</exception>
+        </member>
+        <member name="M:Booseapp.Reset.Compile">
+            <summary>
+            Compiles the Reset command. No compilation is needed for this command.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Reset.Execute">
+            <summary>
+            Executes the Reset command by resetting the canvas and pen position.
+            </summary>
+        </member>
+        <member name="M:Booseapp.Reset.Set(BOOSE.StoredProgram,System.String)">
+            <summary>
+            Sets up the Reset command with parameters and performs validation.
+            </summary>
+            <param name="Program">The stored program context (not used by Reset command).</param>
+            <param name="Params">The parameter string to parse and validate.</param>
+            <exception cref="T:BOOSE.CommandException">Thrown when invalid parameters are provided.</exception>
+        </member>
+        <member name="F:WinFormsApp1.Form1.components">
+            <summary>
+             Required designer variable.
+            </summary>
+        </member>
+        <member name="M:WinFormsApp1.Form1.Dispose(System.Boolean)">
+            <summary>
+             Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:WinFormsApp1.Form1.InitializeComponent">
+            <summary>
+             Required method for Designer support - do not modify
+             the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:WinFormsApp1.Program">
+            <summary>
+            Entry point class for the BOOSE graphics application.
+            </summary>
+        </member>
+        <member name="M:WinFormsApp1.Program.Main">
+            <summary>
+            The main entry point for the application.
+            Initializes the application configuration and starts the main form.
+            </summary>
+        </member>
+        <member name="T:WinFormsApp1.ApplicationConfiguration">
+            <summary>
+             Bootstrap the application configuration.
+            </summary>
+        </member>
+        <member name="M:WinFormsApp1.ApplicationConfiguration.Initialize">
+            <summary>
+             Bootstrap the application as follows:
+             <code>
+             global::System.Windows.Forms.Application.EnableVisualStyles();
+             global::System.Windows.Forms.Application.SetCompatibleTextRenderingDefault(false);
+             global::System.Windows.Forms.Application.SetHighDpiMode(HighDpiMode.SystemAware);
+            </code>
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\mycommandfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\mycommandfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F514317D-B89C-4641-88C3-762C42DF8DEF}|BooseAppTest\\BooseAppTest.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\booseapptest\\appcircletest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F514317D-B89C-4641-88C3-762C42DF8DEF}|BooseAppTest\\BooseAppTest.csproj|solutionrelative:booseapptest\\appcircletest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\apparray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\apparray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\appfor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\appfor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\appwrite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\appwrite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\apppoke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\apppoke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|c:\\users\\asus\\source\\repos\\ase-boose-assignment-geniousoli\\booseapp\\winformsapp1\\apppeek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182451FA-2719-4243-B8E5-B6F6F4E71C52}|WinFormsApp1\\Booseapp.csproj|solutionrelative:winformsapp1\\apppeek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppCircleTest.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\BooseAppTest\\AppCircleTest.cs",
+              "RelativeDocumentMoniker": "BooseAppTest\\AppCircleTest.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\BooseAppTest\\AppCircleTest.cs",
+              "RelativeToolTip": "BooseAppTest\\AppCircleTest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T06:53:02.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppWrite.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppWrite.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppWrite.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppWrite.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppWrite.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAiwAMBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T06:05:47.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyCommandFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\MyCommandFactory.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\MyCommandFactory.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\MyCommandFactory.cs",
+              "RelativeToolTip": "WinFormsApp1\\MyCommandFactory.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAwwDEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:46:49.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppFor.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppFor.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppFor.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppFor.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppFor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:21:13.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppPoke.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppPoke.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppPoke.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppPoke.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppPoke.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAqwKYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:50:28.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppPeek.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppPeek.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppPeek.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppPeek.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppPeek.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwH0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:50:16.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppArray.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppArray.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppArray.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ase-boose-assignment-GeniousOli\\BOOSEapp\\WinFormsApp1\\AppArray.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppArray.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwAkBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:40:15.74Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

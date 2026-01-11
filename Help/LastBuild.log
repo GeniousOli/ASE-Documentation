@@ -1,0 +1,1047 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2025.12.18.0" projectFile="C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\documentation.shfbproj" started="1/10/2026 2:41:53 PM">
+<buildStep step="Initializing">
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
+Locating components in the following folder(s):
+    C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components
+Using framework reflection data for &#39;.NET Framework 4.7.2&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Default2022&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022&#39;
+Loading and initializing plug-ins...
+Website Table of Contents Generator Version 2025.12.18.0
+Copyright &#169; 2006-2025, Eric Woodruff, All Rights Reserved
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\WinFormsApp1\bin\Debug\net8.0-windows\Booseapp.dll
+    Found assembly &#39;C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\WinFormsApp1\bin\Debug\net8.0-windows\Booseapp.dll&#39;
+Source: C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\WinFormsApp1\bin\Debug\net8.0-windows\Booseapp.xml
+
+Copying XML comments files
+SHFB: Warning BE0005: File &#39;C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\WinFormsApp1\bin\Debug\net8.0-windows\Booseapp.xml&#39; does not contain a &#39;doc/members&#39; node and will not be used as an XML comments file.
+SHFB: Warning BE0062: No documentation source XML comments files found.  The help file will not contain any member comments.
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0207
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0085
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+Build started 1/10/2026 2:41:57 PM.
+
+Project &quot;C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj&quot; on node 1 (default targets).
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  Microsoft.Build (v18.0.2+995a3dce41788caebf2b8ca6602a7431f08bfd06)
+  c Microsoft Corporation. All rights reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Using framework redirect &#39;System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39; in place of &#39;System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39;
+  Using framework redirect &#39;System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39; in place of &#39;System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39;
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.ComponentModel.Primitives (System.ComponentModel.Primitives, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a) required by Booseapp [C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.Collections (System.Collections, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a) required by Booseapp [C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.Drawing.Common (System.Drawing.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51) required by Booseapp [C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.Drawing.Primitives (System.Drawing.Primitives, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a) required by Booseapp [C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.Collections.NonGeneric (System.Collections.NonGeneric, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a) required by BOOSE [C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj]
+  Using framework redirect &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
+  Using framework redirect &#39;Accessibility, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;Accessibility, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
+  Wrote information on 2 namespaces, 27 types, and 184 members
+  Merging duplicate type and member information
+  Merged 0 duplicate type(s) and 0 duplicate member(s)
+Done Building Project &quot;C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\GenerateRefInfo-6228fd76-37d5-439e-ab39-9ba89daa74bf.proj&quot; (default targets).
+    Last step completed in 00:00:06.1604
+</buildStep>
+<buildStep step="ApplyDocumentModel">
+Applying document model to reflection output...
+    Last step completed in 00:00:00.4920
+</buildStep>
+<buildStep step="AddApiTopicFilenames">
+Adding topic filenames to API members...
+    Last step completed in 00:00:00.4765
+</buildStep>
+<buildStep step="GenerateApiTopicManifest">
+Generating API topic manifest...
+    Last step completed in 00:00:00.4210
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.1768
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0082
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file for API content...
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00.1662
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    Last step completed in 00:00:01.8576
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0443
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\BuildAssembler.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00.0631
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+<plugIn name="Website Table of Contents Generator" behavior="Before" priority="1000">
+Loading TOC info and adding unique IDs to parent nodes
+</plugIn>Loading configuration...
+Processing topics...
+SHFB: Warning BE0066: ShowMissingComponent: [N:Booseapp] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppArray] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Array.Columns&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Local&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Name&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.ParameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Array.Rows&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.VarName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ArrayRestrictions&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.Compile&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.Execute&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.GetIntArray(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.GetRealArray(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ProcessArrayParametersCompile(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ProcessArrayParametersExecute(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Evaluation.ProcessExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.ProcessParameters(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.SetIntArray(System.Int32,System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.SetRealArray(System.Double,System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.ToString&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.column&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.columns&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.columnS&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.evaluatedExpression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.intArray&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.IsDouble&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.parameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.peekVar&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.pokeValue&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.realArray&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.row&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.rows&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.rowS&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.type&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.valueInt&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.valueReal&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.varName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ArrayRestrictions&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.Compile&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.Execute&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.GetIntArray(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.GetRealArray(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ProcessArrayParametersCompile(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.ProcessArrayParametersExecute(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Evaluation.ProcessExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.ProcessParameters(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.SetIntArray(System.Int32,System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Array.SetRealArray(System.Double,System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;M:BOOSE.Command.ToString&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Array.Columns&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Local&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Name&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.ParameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Command.Program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Array.Rows&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.Value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;P:BOOSE.Evaluation.VarName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.column&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.columns&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.columnS&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.evaluatedExpression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.intArray&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.IsDouble&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.parameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.peekVar&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.pokeValue&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Command.program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.realArray&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.row&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.rows&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.rowS&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.type&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.valueInt&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Array.valueReal&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Array&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;F:BOOSE.Evaluation.varName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppArray] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.ArrayExists(System.String,System.Boolean)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.ArrayExists(System.String,System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.ArrayExists(System.String,System.Boolean)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.ArrayExists(System.String,System.Boolean)] Missing &lt;param name=&quot;isReal&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppArray.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppArray.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)] Missing &lt;param name=&quot;rows&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayDimensions(System.String,System.Int32@,System.Int32@)] Missing &lt;param name=&quot;cols&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayType(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayType(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayType(System.String)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetArrayValue(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArrayDirect(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArrayDirect(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetIntArrayDirect(System.String)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArray(System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArrayDirect(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArrayDirect(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.GetRealArrayDirect(System.String)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.ResetArrayCount] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppArray.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetArrayValue(System.String,System.String,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.Double,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;arrayName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppArray.SetRealArray(System.String,System.Double,System.Int32,System.Int32)] Missing &lt;param name=&quot;col&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppBoolean] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Local&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Name&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.ParameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.VarName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Evaluation.ProcessExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Command.ProcessParameters(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Command.ToString&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.evaluatedExpression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.IsDouble&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.parameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.varName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Evaluation.ProcessExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Command.ProcessParameters(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;M:BOOSE.Command.ToString&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Local&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Name&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.ParameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Command.Program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.Value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;P:BOOSE.Evaluation.VarName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.evaluatedExpression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.expression&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.IsDouble&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.parameterList&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.parameters&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.paramsint&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Command.program&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Command&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.value&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;F:BOOSE.Evaluation.varName&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Fields.T:Booseapp.AppBoolean] Unknown reference link target &#39;T:BOOSE.Evaluation&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.CheckParameters(System.String[])] Missing &lt;param name=&quot;Parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppBoolean.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppBoolean.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppBoolean.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Exists(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Exists(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Exists(System.String)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.GetBoolean(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.GetBoolean(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.GetBoolean(System.String)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:Booseapp.AppBoolean.Program] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:Booseapp.AppBoolean.Program] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppBoolean.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppCall] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppCall] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCall.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCall.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCall.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.GetArguments] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.GetArguments] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.GetMethodName] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.GetMethodName] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCall.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppCanvas] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppCanvas] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Circle(System.Int32,System.Boolean)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Circle(System.Int32,System.Boolean)] Missing &lt;param name=&quot;radius&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Circle(System.Int32,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Circle(System.Int32,System.Boolean)] Unknown reference link target &#39;M:BOOSE.ICanvas.Circle(System.Int32,System.Boolean)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Clear] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Clear] Unknown reference link target &#39;M:BOOSE.ICanvas.Clear&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.DrawTo(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.DrawTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.DrawTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.DrawTo(System.Int32,System.Int32)] Unknown reference link target &#39;M:BOOSE.ICanvas.DrawTo(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.AppCanvas.Fill] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.getBitmap] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.getBitmap] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.getBitmap] Unknown reference link target &#39;M:BOOSE.ICanvas.getBitmap&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.MoveTo(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.MoveTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.MoveTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.MoveTo(System.Int32,System.Int32)] Unknown reference link target &#39;M:BOOSE.ICanvas.MoveTo(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.AppCanvas.PenColour] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Booseapp.AppCanvas.PenColour] Unknown reference link target &#39;P:BOOSE.ICanvas.PenColour&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.AppCanvas.PenWidth] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)] Unknown reference link target &#39;M:BOOSE.ICanvas.Rect(System.Int32,System.Int32,System.Boolean)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Reset] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Reset] Unknown reference link target &#39;M:BOOSE.ICanvas.Reset&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Set(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Set(System.Int32,System.Int32)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Set(System.Int32,System.Int32)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Set(System.Int32,System.Int32)] Unknown reference link target &#39;M:BOOSE.ICanvas.Set(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetBgColour(System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetBgColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;red&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetBgColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;green&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetBgColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;blue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;red&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;green&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;blue&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)] Unknown reference link target &#39;M:BOOSE.ICanvas.SetColour(System.Int32,System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Tri(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Tri(System.Int32,System.Int32)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.Tri(System.Int32,System.Int32)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.Tri(System.Int32,System.Int32)] Unknown reference link target &#39;M:BOOSE.ICanvas.Tri(System.Int32,System.Int32)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.WriteText(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCanvas.WriteText(System.String)] Missing &lt;param name=&quot;text&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCanvas.WriteText(System.String)] Unknown reference link target &#39;M:BOOSE.ICanvas.WriteText(System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.AppCanvas.Xpos] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Booseapp.AppCanvas.Xpos] Unknown reference link target &#39;P:BOOSE.ICanvas.Xpos&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.AppCanvas.Ypos] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Booseapp.AppCanvas.Ypos] Unknown reference link target &#39;P:BOOSE.ICanvas.Ypos&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppCircle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppCircle] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.#ctor(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.#ctor(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppCircle.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppElse] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppElse] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppElse.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppElse.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppElse.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppElse.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppEndFor] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppEndFor] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndFor.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndFor.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndFor.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndFor.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppEndIF] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppEndIF] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndIF.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndIF.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndIF.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndIF.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppEndMethod] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppEndMethod] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndMethod.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndMethod.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndMethod.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndMethod.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppEndWhile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppEndWhile] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndWhile.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndWhile.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndWhile.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.GetEndWhileIndex] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.GetEndWhileIndex] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.GetWhileIndex] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.GetWhileIndex] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppEndWhile.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.SetEndWhileIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.SetEndWhileIndex(System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.SetWhileIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppEndWhile.SetWhileIndex(System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppFor] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppFor] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppFor.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppFor.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppFor.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetEndExpr] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetEndExpr] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetLoopVariable] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetLoopVariable] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetStepExpr] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.GetStepExpr] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppFor.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppIf] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppIf] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppIf.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppIf.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppIf.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppIf.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppInt] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppInt] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppInt.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppInt.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppInt.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.ResetVariableCount] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppInt.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.SetVariableName(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppInt.SetVariableName(System.String)] Missing &lt;param name=&quot;variableName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppMethod] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppMethod] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMethod.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMethod.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMethod.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.GetMethodDefinition] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.GetMethodDefinition] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.GetMethodName] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.GetMethodName] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMethod.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.SetMethodEndIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.SetMethodEndIndex(System.Int32)] Missing &lt;param name=&quot;endIndex&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.SetMethodStartIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMethod.SetMethodStartIndex(System.Int32)] Missing &lt;param name=&quot;startIndex&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppMoveto] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppMoveto] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.#ctor(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.#ctor(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppMoveto.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppPeek] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppPeek] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPeek.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPeek.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPeek.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPeek.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPeek.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPeek.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppPoke] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppPoke] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPoke.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPoke.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPoke.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppPoke.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPoke.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppPoke.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppReal] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppReal] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppReal.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppReal.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppReal.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.ResetVariableCount] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppReal.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.SetRealVariable(System.String,System.Double)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.SetRealVariable(System.String,System.Double)] Missing &lt;param name=&quot;variableName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.SetRealVariable(System.String,System.Double)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.SetVariableName(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.SetVariableName(System.String)] Missing &lt;param name=&quot;variableName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.TryGetRealVariable(System.String,System.Double@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.TryGetRealVariable(System.String,System.Double@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.TryGetRealVariable(System.String,System.Double@)] Missing &lt;param name=&quot;variableName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppReal.TryGetRealVariable(System.String,System.Double@)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppRectangle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppRectangle] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.#ctor(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.#ctor(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppRectangle.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppStoredProgram] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;P:BOOSE.StoredProgram.PC&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Add(BOOSE.Command)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.AddMethod(BOOSE.Method)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.AddVariable(BOOSE.Evaluation)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Commandsleft&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.DeleteVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.EvaluateExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.EvaluateExpressionWithString(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.FindVariable(BOOSE.Evaluation)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.FindVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetMethod(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVariable(System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVarValue(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.IsExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.IsValidProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.NextCommand&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Pop&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Push(BOOSE.ConditionalCommand)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.ResetProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Run&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.SetSyntaxStatus(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Double)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.VariableExists(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Add(BOOSE.Command)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.AddMethod(BOOSE.Method)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.AddVariable(BOOSE.Evaluation)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Commandsleft&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.DeleteVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.EvaluateExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.EvaluateExpressionWithString(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.FindVariable(BOOSE.Evaluation)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.FindVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetMethod(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVariable(System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVariable(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.GetVarValue(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.IsExpression(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.IsValidProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.NextCommand&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Pop&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Push(BOOSE.ConditionalCommand)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.ResetProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.Run&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.SetSyntaxStatus(System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Boolean)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Double)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.UpdateVariable(System.String,System.Int32)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;M:BOOSE.StoredProgram.VariableExists(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;P:BOOSE.StoredProgram.PC&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:Booseapp.AppStoredProgram] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppStoredProgram.#ctor(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppStoredProgram.#ctor(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppStoredProgram.Run] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppStoredProgram.Run] Unknown reference link target &#39;M:BOOSE.IStoredProgram.Run&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppWhile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppWhile] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWhile.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWhile.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWhile.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.GetCondition] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.GetCondition] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.GetEndWhileIndex] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.GetEndWhileIndex] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWhile.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.SetEndWhileIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.SetEndWhileIndex(System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.SetWhileIndex(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWhile.SetWhileIndex(System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.AppWrite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.AppWrite] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.#ctor(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.#ctor(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.CheckParameters(System.String[])] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.CheckParameters(System.String[])] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.CheckParameters(System.String[])] Unknown reference link target &#39;M:BOOSE.ICommand.CheckParameters(System.String[])&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.Compile] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.Compile] Unknown reference link target &#39;M:BOOSE.ICommand.Compile&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.Execute] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.Execute] Unknown reference link target &#39;M:BOOSE.ICommand.Execute&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;program&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)] Missing &lt;param name=&quot;Params&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;T:BOOSE.StoredProgram&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.AppWrite.Set(BOOSE.StoredProgram,System.String)] Unknown reference link target &#39;M:BOOSE.ICommand.Set(BOOSE.StoredProgram,System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.ExecutionStateManager] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.GetDepth] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.GetDepth] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.HandleElse] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.PopContext] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.PushContext(System.Boolean)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.PushContext(System.Boolean)] Missing &lt;param name=&quot;conditionResult&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.Reset] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.ShouldSkipExecution] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.ExecutionStateManager.ShouldSkipExecution] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.ExecutionStateManager.ConditionalContext] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.ExecutionStateManager.ConditionalContext.ConditionResult] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.ExecutionStateManager.ConditionalContext.InElseBlock] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.ExecutionStateManager.ConditionalContext.ShouldSkip] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.MethodDefinition] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MethodDefinition.#ctor(System.String,System.String)] Missing &lt;param name=&quot;methodName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MethodDefinition.#ctor(System.String,System.String)] Missing &lt;param name=&quot;returnType&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.EndLine] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.MethodName] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.Parameters] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.ReturnType] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.ReturnValue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:Booseapp.MethodDefinition.StartLine] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:Booseapp.MyCommandFactory] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.MyCommandFactory] Unknown reference link target &#39;T:BOOSE.CommandFactory&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:Booseapp.MyCommandFactory] Unknown reference link target &#39;M:BOOSE.CommandFactory.MakeCommand(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:Booseapp.MyCommandFactory] Unknown reference link target &#39;M:BOOSE.CommandFactory.MakeCommand(System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.Instance(BOOSE.ICanvas)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.Instance(BOOSE.ICanvas)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.Instance(BOOSE.ICanvas)] Missing &lt;param name=&quot;canvas&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.MyCommandFactory.Instance(BOOSE.ICanvas)] Unknown reference link target &#39;T:BOOSE.ICanvas&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.MakeCommand(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.MakeCommand(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Booseapp.MyCommandFactory.MakeCommand(System.String)] Missing &lt;param name=&quot;commandType&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.MyCommandFactory.MakeCommand(System.String)] Unknown reference link target &#39;T:BOOSE.ICommand&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Booseapp.MyCommandFactory.MakeCommand(System.String)] Unknown reference link target &#39;M:BOOSE.ICommandFactory.MakeCommand(System.String)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [N:WinFormsApp1] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:WinFormsApp1.Form1] Missing &lt;summary&gt; documentation
+Processed 256 topic(s)
+869 warning(s)
+CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 3 of 15.
+CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 4 of 30.
+<plugIn name="Website Table of Contents Generator" behavior="After" priority="1000">
+Generating TOC fragment files
+</plugIn>    Last step completed in 00:00:25.5948
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\bulma.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css.map -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\bulma.css.map
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.min.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\bulma.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\font-awesome.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.min.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\font-awesome.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ja-JP.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\ja-JP.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ko-KR.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\ko-KR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\presentationStyle.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\presentationStyle.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\vs.min.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\vs.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-CN.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\zh-CN.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-TW.css -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\css\zh-TW.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\icons\favicon.ico -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\icons\favicon.ico
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\clipboard.min.js -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\scripts\clipboard.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\highlight.min.js -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\scripts\highlight.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\jquery-3.5.1.min.js -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\scripts\jquery-3.5.1.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\presentationStyle.js -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\scripts\presentationStyle.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.ttf -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-brands-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.woff2 -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-brands-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.ttf -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-regular-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.woff2 -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-regular-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.ttf -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-solid-900.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.woff2 -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-solid-900.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.ttf -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-v4compatibility.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.woff2 -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\webfonts\fa-v4compatibility.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\GeneralError.html -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\GeneralError.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\index.html -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\index.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\PageNotFound.html -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\PageNotFound.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\search.html -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\search.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.aspx -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\SearchHelp.aspx
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.inc.php -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\SearchHelp.inc.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.php -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\SearchHelp.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\Web.Config -&gt; C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\Help\Working\Output\Website\Web.Config
+    Last step completed in 00:00:00.9287
+</buildStep>
+<buildStep step="GenerateFullTextIndex">
+Generating full-text index for the website...
+
+    Last step completed in 00:00:01.5961
+</buildStep>
+<buildStep step="CopyingWebsiteFiles">
+Copying website files to output folder...
+
+Copied 380 files for the website content
+    Last step completed in 00:00:01.4133
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.3033
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 1/10/2026 2:42:36 PM.  Total time: 00:00:43.0197
+
+</buildStep>
+</shfbBuild>

@@ -1,0 +1,16 @@
+2026-01-10T04:13:53.5799129+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.3+c252b64ad913ea9411fc5d17bfd5580d2d061497
+2026-01-10T04:13:53.6056032+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-01-10T04:13:53.6072587+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-01-10T04:13:53.6072667+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 04:13:53.543
+2026-01-10T04:13:53.6095592+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 11808
+2026-01-10T04:13:53.6098078+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 8.0.21
+2026-01-10T04:13:53.6098240+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.21\System.Private.CoreLib.dll
+2026-01-10T04:13:53.6098378+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-01-10T04:13:53.6098416+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\soft\bin\Debug\net8.0-windows\softwaretesting.dll
+2026-01-10T04:13:53.6101952+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\soft\bin\Debug\net8.0-windows\Log --results-directory C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\TestResults --client-port 52459'
+2026-01-10T04:13:53.6120345+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-01-10T04:13:53.6413319+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-01-10T04:13:53.6458989+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\soft\bin\Debug\net8.0-windows\softwaretesting.testconfig.json' not found.
+2026-01-10T04:13:53.6474921+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2026-01-10T04:13:53.8564631+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.4' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2026-01-10T04:13:54.0007926+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter INFORMATION Test Parallelization enabled for C:\Users\Asus\source\repos\ase-boose-assignment-GeniousOli\BOOSEapp\soft\bin\Debug\net8.0-windows\softwaretesting.dll (Workers: 8, Scope: MethodLevel)

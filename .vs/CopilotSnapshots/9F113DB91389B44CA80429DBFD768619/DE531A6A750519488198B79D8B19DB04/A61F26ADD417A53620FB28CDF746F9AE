@@ -1,0 +1,477 @@
+﻿using BOOSE;
+
+using Booseapp;
+using Booseapp.Booseapp;
+using System.Diagnostics;
+using System;
+using System.Drawing;
+using System.IO;
+using System.Windows.Forms;
+
+namespace WinFormsApp1
+{
+    /// <summary>
+    /// Main form for the BOOSE graphics application.
+    /// Provides a user interface for executing BOOSE commands, displaying graphics,
+    /// and managing debugging output.
+    /// </summary>
+    public partial class Form1 : Form
+    {
+        /// <summary>
+        /// The drawing canvas for BOOSE graphics operations.
+        /// </summary>
+        AppCanvas canvas;
+
+        /// <summary>
+        /// Factory for creating BOOSE command instances.
+        /// </summary>
+        MyCommandFactory Factory;
+
+        /// <summary>
+        /// Stores and manages the multi-line BOOSE program.
+        /// </summary>
+        AppStoredProgram Program;
+
+        /// <summary>
+        /// Parser for converting text commands into executable BOOSE commands.
+        /// </summary>
+        IParser Parser;
+
+        /// <summary>
+        /// Checkbox control for toggling the pointer visibility on the canvas.
+        /// </summary>
+        private CheckBox chkShowPointer;
+
+        /// <summary>
+        /// Label control displaying the current pen position coordinates.
+        /// </summary>
+        private Label lblPointer;
+
+        /// <summary>
+        /// Initializes a new instance of the Form1 class.
+        /// Sets up the canvas, command factory, parser, and UI controls.
+        /// </summary>
+        public Form1()
+        {
+            InitializeComponent();
+
+            Debug.WriteLine(AboutBOOSE.about());
+
+            // Create canvas
+            canvas = new Booseapp.AppCanvas(800, 450);
+
+            // Show initial canvas
+            UpdatePictureWithPointer();
+
+            // Create factory WITH canvas reference
+            Factory = MyCommandFactory.Instance(canvas);
+
+            // Stored program
+            Program = new AppStoredProgram(canvas);
+
+            // Create parser
+            Parser = new Parser(Factory, Program);
+
+            chkShowPointer = new CheckBox
+            {
+                Text = "Show Pointer",
+                Checked = true,
+                AutoSize = true,
+                Location = new Point(10, 10)
+            };
+            chkShowPointer.CheckedChanged += chkShowPointer_CheckedChanged;
+            this.Controls.Add(chkShowPointer);
+
+            lblPointer = new Label
+            {
+                AutoSize = true,
+                Location = new Point(10, 35)
+            };
+            this.Controls.Add(lblPointer);
+
+            // Initialize debug output
+            debug.ReadOnly = true;
+            debug.ScrollBars = ScrollBars.Vertical;
+            ClearDebugOutput();
+
+            // Wire menu handlers (use menu items created in designer)
+            loadToolStripMenuItem.Click += loadToolStripMenuItem_Click;
+            saveToolStripMenuItem.Click += saveToolStripMenuItem_Click;
+        }
+
+        /// <summary>
+        /// Clears the debug output text box.
+        /// </summary>
+        private void ClearDebugOutput()
+        {
+            debug.Clear();
+        }
+
+        /// <summary>
+        /// Appends a message to the debug output text box.
+        /// </summary>
+        /// <param name="message">The message to append.</param>
+        private void AppendDebugOutput(string message)
+        {
+            debug.AppendText(message + Environment.NewLine);
+        }
+
+        /// <summary>
+        /// Logs a message with a timestamp to the debug output.
+        /// </summary>
+        /// <param name="message">The message to log.</param>
+        private void LogDebug(string message)
+        {
+            string timestamp = DateTime.Now.ToString("HH:mm:ss.fff");
+            AppendDebugOutput($"[{timestamp}] {message}");
+        }
+
+        /// <summary>
+        /// Logs the current canvas state (X and Y positions) to the debug output.
+        /// </summary>
+        private void LogCanvasState()
+        {
+            AppendDebugOutput($"  Canvas State: X={canvas.Xpos}, Y={canvas.Ypos}");
+        }
+
+        /// <summary>
+        /// Handles the KeyDown event for the single-line command input.
+        /// Executes a single BOOSE command when Enter is pressed.
+        /// </summary>
+        /// <param name="sender">The control that raised the event.</param>
+        /// <param name="e">The key event arguments.</param>
+        private void singleline_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                string command = singleline.Text.Trim();
+
+                if (command.Length == 0)
+                    return;
+
+                try
+                {
+                    LogDebug($"Single-line command: '{command}'");
+
+                    // Parse command name and parameters (keep parameters as single string)
+                    var parts = command.Split(new[] { ' ', '\t' }, 2, StringSplitOptions.RemoveEmptyEntries);
+                    if (parts.Length == 0)
+                        return;
+
+                    string cmdName = parts[0];
+                    string paramStr = parts.Length > 1 ? parts[1] : string.Empty;
+
+                    LogDebug($"  Creating command '{cmdName}' with params '{paramStr}'");
+
+                    // Create the command using the existing factory bound to the current canvas
+                    ICommand cmd = Factory.MakeCommand(cmdName);
+
+                    // Set up the command (pass the current Program in case command needs it)
+                    cmd.Set(Program, paramStr);
+
+                    // Check if we should skip execution (but always execute control flow commands)
+                    bool shouldSkip = ExecutionStateManager.ShouldSkipExecution();
+                    bool isControlFlowCommand = cmdName.Equals("if", StringComparison.OrdinalIgnoreCase) ||
+                                                cmdName.Equals("else", StringComparison.OrdinalIgnoreCase) ||
+                                                cmdName.Equals("endif", StringComparison.OrdinalIgnoreCase) ||
+                                                cmdName.Equals("end", StringComparison.OrdinalIgnoreCase);
+
+                    if (shouldSkip && !isControlFlowCommand)
+                    {
+                        LogDebug("  Command skipped (in false condition block)");
+                    }
+                    else
+                    {
+                        // Compile if needed and execute immediately against the existing canvas
+                        cmd.Compile();
+                        cmd.Execute();
+
+                        LogCanvasState();
+                        LogDebug("  Command executed successfully");
+                    }
+
+                    UpdatePictureWithPointer();
+                }
+                catch (Exception ex)
+                {
+                    LogDebug($"ERROR: {ex.Message}");
+                }
+
+                singleline.Clear();
+            }
+        }
+
+        /// <summary>
+        /// Retrieves the program lines from the multi-line text box.
+        /// </summary>
+        /// <returns>An array of program lines, or an empty array if the text box is empty.</returns>
+        public string[] GetProgramLines()
+        {
+            return rtbProgram.Lines ?? System.Array.Empty<string>();
+        }
+
+        /// <summary>
+        /// Logs the current program content to the debug output with line numbers.
+        /// </summary>
+        public void LogProgramToDebug()
+        {
+            var lines = GetProgramLines();
+            LogDebug("---- Program Content ----");
+            for (int i = 0; i < lines.Length; i++)
+            {
+                AppendDebugOutput($"  {i + 1}: {lines[i]}");
+            }
+            AppendDebugOutput("---- End Program ----");
+        }
+
+        /// <summary>
+        /// Executes the multi-line BOOSE program from the program text box.
+        /// Handles parsing, validation, and execution with comprehensive debug logging.
+        /// </summary>
+        /// <param name="sender">The control that raised the event.</param>
+        /// <param name="e">The event arguments.</param>
+        private void button1_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                ClearDebugOutput();
+                LogDebug("=== Starting Multi-line Program Execution ===");
+
+                LogProgramToDebug();
+
+                var lines = GetProgramLines();
+                if (lines == null || lines.Length == 0)
+                {
+                    LogDebug("No commands to execute");
+                    return;
+                }
+
+                // Clear the canvas before running the program
+                canvas.Clear();
+                canvas.Reset();
+
+                // Get fresh factory and program references
+                Factory = MyCommandFactory.Instance(canvas);
+                Program = new AppStoredProgram(canvas);
+
+                LogDebug("Executing commands...");
+                int lineCount = 0;
+                foreach (var raw in lines)
+                {
+                    var line = raw?.Trim();
+                    if (string.IsNullOrEmpty(line))
+                        continue;
+
+                    try
+                    {
+                        lineCount++;
+                        LogDebug($"  Line {lineCount}: Executing '{line}'");
+
+                        // Parse command name and parameters (keep parameters as single string)
+                        var parts = line.Split(new[] { ' ', '\t' }, 2, StringSplitOptions.RemoveEmptyEntries);
+                        if (parts.Length == 0)
+                            continue;
+
+                        string cmdName = parts[0];
+                        string paramStr = parts.Length > 1 ? parts[1] : string.Empty;
+
+                        // Create the command using our factory
+                        ICommand cmd = Factory.MakeCommand(cmdName);
+
+                        // Set up the command with parameters
+                        cmd.Set(Program, paramStr);
+
+                        // Check if we should skip execution (but always execute control flow commands)
+                        bool shouldSkip = ExecutionStateManager.ShouldSkipExecution();
+                        bool isControlFlowCommand = cmdName.Equals("if", StringComparison.OrdinalIgnoreCase) ||
+                                                    cmdName.Equals("else", StringComparison.OrdinalIgnoreCase) ||
+                                                    cmdName.Equals("endif", StringComparison.OrdinalIgnoreCase) ||
+                                                    cmdName.Equals("end", StringComparison.OrdinalIgnoreCase);
+
+                        if (shouldSkip && !isControlFlowCommand)
+                        {
+                            LogDebug($"    ? Line {lineCount} skipped (in false condition block)");
+                        }
+                        else
+                        {
+                            // Compile and execute immediately
+                            cmd.Compile();
+                            cmd.Execute();
+
+                            LogDebug($"    ? Line {lineCount} executed successfully");
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        LogDebug($"  ERROR executing line {lineCount}: {ex.Message}");
+                        throw;
+                    }
+                }
+
+                LogDebug($"Successfully executed {lineCount} command(s)");
+
+                LogCanvasState();
+                LogDebug("=== Program Execution Completed Successfully ===");
+
+                UpdatePictureWithPointer();
+            }
+            catch (Exception ex)
+            {
+                LogDebug($"=== Program Execution Failed ===");
+                LogDebug($"Error: {ex.Message}");
+            }
+        }
+
+        /// <summary>
+        /// Save menu handler — opens a SaveFileDialog and saves the canvas image.
+        /// Uses AppCanvas.SaveToFile when available, falls back to saving the bitmap returned by getBitmap().
+        /// </summary>
+        private void saveToolStripMenuItem_Click(object? sender, EventArgs e)
+        {
+            using (var dlg = new SaveFileDialog())
+            {
+                dlg.Filter = "PNG Image|*.png|JPEG Image|*.jpg;*.jpeg|Bitmap|*.bmp|All Files|*.*";
+                dlg.DefaultExt = "png";
+                dlg.AddExtension = true;
+                dlg.FileName = "canvas.png";
+
+                if (dlg.ShowDialog(this) != DialogResult.OK)
+                    return;
+
+                try
+                {
+                    string path = dlg.FileName;
+
+                    // Prefer canvas API if available
+                    if (canvas is Booseapp.AppCanvas ac)
+                    {
+                        var bmpObj = ac.getBitmap();
+                        if (bmpObj is Bitmap bmp)
+                        {
+                            bmp.Save(path);
+                        }
+                        else
+                        {
+                            throw new InvalidOperationException("Canvas bitmap is not available for saving.");
+                        }
+                    }
+                    else
+                    {
+                        var bmpObj = canvas.getBitmap();
+                        if (bmpObj is Bitmap bmp)
+                        {
+                            bmp.Save(path);
+                        }
+                        else
+                        {
+                            throw new InvalidOperationException("Canvas bitmap is not available for saving.");
+                        }
+                    }
+
+                    LogDebug("Saved canvas to: " + path);
+                }
+                catch (Exception ex)
+                {
+                    LogDebug("SAVE ERROR: " + ex.Message);
+                }
+            }
+        }
+
+        /// <summary>
+        /// Load menu handler — opens an OpenFileDialog and loads the image into the canvas.
+        /// Uses AppCanvas.LoadFromFile when available; otherwise draws the image into the existing bitmap.
+        /// </summary>
+        private void loadToolStripMenuItem_Click(object? sender, EventArgs e)
+        {
+            using (var dlg = new OpenFileDialog())
+            {
+                dlg.Filter = "Image Files|*.png;*.jpg;*.jpeg;*.bmp;*.gif|All Files|*.*";
+                if (dlg.ShowDialog(this) != DialogResult.OK)
+                    return;
+
+                try
+                {
+                    string path = dlg.FileName;
+
+                    // Remove the call to LoadFromFile, which does not exist on AppCanvas
+                    // Always use the fallback logic to load the image into the canvas bitmap
+                    var bmpObj = canvas.getBitmap();
+                    if (bmpObj is Bitmap bmp)
+                    {
+                        using (var img = Image.FromFile(path))
+                        using (Graphics g = Graphics.FromImage(bmp))
+                        {
+                            // scale to fit existing canvas
+                            g.Clear(Color.White);
+                            g.DrawImage(img, 0, 0, bmp.Width, bmp.Height);
+                        }
+                    }
+                    else
+                    {
+                        throw new InvalidOperationException("Canvas bitmap is not available for loading.");
+                    }
+
+                    LogDebug("Loaded image: " + path);
+                    UpdatePictureWithPointer();
+                }
+                catch (Exception ex)
+                {
+                    LogDebug("LOAD ERROR: " + ex.Message);
+                }
+            }
+        }
+
+        /// <summary>
+        /// Updates the picture box display with the current canvas and draws the pointer if enabled.
+        /// </summary>
+        private void UpdatePictureWithPointer()
+        {
+            var bmpObj = canvas.getBitmap();
+            if (bmpObj == null)
+                return;
+
+            Bitmap src = bmpObj as Bitmap ?? new Bitmap((Image)bmpObj);
+            Bitmap copy = new Bitmap(src);
+
+            if (chkShowPointer?.Checked == true)
+            {
+                int x = canvas.Xpos;
+                int y = canvas.Ypos;
+
+                using (Graphics g = Graphics.FromImage(copy))
+                using (var pen = new Pen(Color.Red, 2))
+                using (var brush = new SolidBrush(Color.FromArgb(160, Color.Red)))
+                {
+                    int r = 6;
+                    g.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+                    g.FillEllipse(brush, x - r, y - r, r * 2, r * 2);
+                    g.DrawEllipse(pen, x - r, y - r, r * 2, r * 2);
+                    g.DrawLine(pen, x - r - 3, y, x + r + 3, y);
+                    g.DrawLine(pen, x, y - r - 3, x, y + r + 3);
+                }
+            }
+
+            pictureBoxCanvas.Image = copy;
+
+            if (lblPointer != null)
+            {
+                lblPointer.Text = $"Pointer: X={canvas.Xpos} Y={canvas.Ypos}";
+            }
+        }
+
+        /// <summary>
+        /// Handles the CheckedChanged event for the show pointer checkbox.
+        /// Refreshes the display when the checkbox is toggled.
+        /// </summary>
+        /// <param name="sender">The checkbox control that raised the event.</param>
+        /// <param name="e">The event arguments.</param>
+        private void chkShowPointer_CheckedChanged(object? sender, EventArgs e)
+        {
+            UpdatePictureWithPointer();
+        }
+
+        
+    }
+}
